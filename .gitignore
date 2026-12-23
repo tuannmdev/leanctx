@@ -11,3 +11,7 @@ Thumbs.db
 .idea/
 .vscode/
 docs/ignore-docs/
+
+# Python bytecode (Spec Kit scripts)
+__pycache__/
+*.pyc
