@@ -1,0 +1,13 @@
+# Claude Code: machine-local settings and state
+.claude/settings.local.json
+.claude/*.local.*
+
+# Rust
+/target/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+docs/ignore-docs/
